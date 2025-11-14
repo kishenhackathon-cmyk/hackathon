@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kampung AI Quest</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Kampung</string>
+    <string name="welcome_subtitle">AI Quest</string>
+    <string name="welcome_message">Your Community is Here!</string>
+    <string name="welcome_description">Connect with Friends, Old and New</string>
+    <string name="welcome_details">Find and chat with neighbors and friends, building meaningful connections right in your community.</string>
+    <string name="join_kampung">Join Our Kampung</string>
+    <string name="already_have_account">I already have an account</string>
+
+    <!-- Dashboard -->
+    <string name="explore_community">Explore Your Community</string>
+    <string name="all_activities">All</string>
+    <string name="outdoors">Outdoors</string>
+    <string name="social">Social</string>
+    <string name="educational">Educational</string>
+    <string name="health">Health</string>
+    <string name="wellness">Wellness</string>
+    <string name="view_details">View Details</string>
+    <string name="start_quest">Start Quest</string>
+    <string name="miles_away">%1$.1f miles away</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="points">%1$d pts</string>
+
+    <!-- Friends -->
+    <string name="my_friends">My Friends</string>
+    <string name="kampung_connect">Kampung Connect</string>
+    <string name="add_new_friend">Add a New Friend</string>
+    <string name="trusted_contacts">My Trusted Contacts</string>
+    <string name="online">Online</string>
+    <string name="message">Message</string>
+    <string name="call">Call</string>
+
+    <!-- Chat -->
+    <string name="companion">Companion</string>
+    <string name="hello_user">Hello %1$s,</string>
+    <string name="lovely_to_see_you">It\'s lovely to see you today!</string>
+    <string name="ready_to_chat">Let me know when you\'re ready to chat. Just tap the microphone below.</string>
+    <string name="tell_story">Tell me a story</string>
+    <string name="whats_weather">What\'s the weather?</string>
+    <string name="play_music">Play some music</string>
+    <string name="how_feeling">How are you feeling?</string>
+    <string name="listening">Listening...</string>
+    <string name="speaking">Speaking...</string>
+
+    <!-- Settings -->
+    <string name="settings_safety">Settings &amp; Safety</string>
+    <string name="my_preferences">My Preferences</string>
+    <string name="edit_profile">Edit My Profile</string>
+    <string name="edit_profile_desc">Update your personal information</string>
+    <string name="event_reminders">Event Reminders</string>
+    <string name="event_reminders_desc">Get notified for upcoming events</string>
+    <string name="text_size">Text Size</string>
+    <string name="text_size_desc">Make text easier to read</string>
+    <string name="caregiver_alerts">Caregiver Alerts</string>
+    <string name="enable_caregiver">Enable Caregiver Alerts</string>
+    <string name="enable_caregiver_desc">Alert caregivers in case of need</string>
+    <string name="manage_caregivers">Manage Caregivers</string>
+    <string name="manage_caregivers_desc">Add or remove caregiver contacts</string>
+    <string name="privacy_settings">Privacy Settings</string>
+    <string name="kampung_ai">Kampung AI</string>
+    <string name="kampung_ai_desc">Allow AI to monitor activity for safety</string>
+    <string name="careline_integration">CareLine Integration</string>
+    <string name="careline_desc">Share data for emergency response</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_desc">View our privacy practices</string>
+    <string name="save_changes">Save Changes</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="friends">Friends</string>
+    <string name="events">Events</string>
+    <string name="profile">Profile</string>
+    <string name="activities">Activities</string>
+    <string name="community">Community</string>
+    <string name="assistant">Assistant</string>
+
+    <!-- Permissions -->
+    <string name="permission_required">Permission Required</string>
+    <string name="microphone_permission">Microphone permission is required for voice chat</string>
+    <string name="location_permission">Location permission helps us find activities near you</string>
+    <string name="camera_permission">Camera permission is needed for profile photos</string>
+    <string name="notification_permission">Notification permission keeps you updated</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="deny">Deny</string>
+
+    <!-- Error Messages -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">Please check your internet connection</string>
+    <string name="error_voice_recognition">Voice recognition unavailable</string>
+    <string name="error_loading">Loading failed. Please try again.</string>
+
+    <!-- Success Messages -->
+    <string name="success_profile_updated">Profile updated successfully</string>
+    <string name="success_friend_added">Friend added successfully</string>
+    <string name="success_quest_joined">You\'ve joined the quest!</string>
+    <string name="success_settings_saved">Settings saved successfully</string>
+</resources>

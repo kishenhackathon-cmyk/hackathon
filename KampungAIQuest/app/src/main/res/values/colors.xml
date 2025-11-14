@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorPrimaryLight">#C8E6C9</color>
+
+    <!-- Secondary Colors -->
+    <color name="colorSecondary">#FF9800</color>
+    <color name="colorSecondaryDark">#F57C00</color>
+    <color name="colorSecondaryLight">#FFE0B2</color>
+
+    <!-- Accent Colors -->
+    <color name="colorAccent">#2196F3</color>
+    <color name="colorAccentDark">#1976D2</color>
+    <color name="colorAccentLight">#BBDEFB</color>
+
+    <!-- Background Colors -->
+    <color name="colorBackground">#FAFAFA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorError">#D32F2F</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textDisabled">#BDBDBD</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="textOnSecondary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="online">#4CAF50</color>
+    <color name="offline">#9E9E9E</color>
+    <color name="away">#FFC107</color>
+    <color name="busy">#F44336</color>
+
+    <!-- Emotion Colors -->
+    <color name="happy">#FFD54F</color>
+    <color name="sad">#90CAF9</color>
+    <color name="excited">#FFB74D</color>
+    <color name="confused">#CE93D8</color>
+    <color name="worried">#EF9A9A</color>
+    <color name="neutral">#B0BEC5</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent">#80000000</color>
+
+    <!-- Ripple Effect -->
+    <color name="ripple_light">#1F000000</color>
+    <color name="ripple_dark">#33FFFFFF</color>
+</resources>

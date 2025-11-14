@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831707460156",
+    "project_id": "kampungaiquest",
+    "storage_bucket": "kampungaiquest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831707460156:android:ba800971af22e979eb4939",
+        "android_client_info": {
+          "package_name": "com.kampung.aiquest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr0qpgBoftDmhNG6IpXV_mEFgKPd3r8m8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

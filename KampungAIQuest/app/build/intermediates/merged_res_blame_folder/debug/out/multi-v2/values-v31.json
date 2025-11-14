@@ -1,0 +1,47 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.kampung.aiquest.app-mergeDebugResources-69:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Hacker7\\Documents\\POC\\KampungAIQuest\\app\\src\\main\\res\\values-v31\\themes.xml",
+                    "from": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "115",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "545"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "485"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Hacker7\\.gradle\\caches\\transforms-3\\4d6e65ea8e0d88dfcbda6ae67a6b2977\\transformed\\jetified-core-splashscreen-1.0.1\\res\\values-v31\\values-v31.xml",
+                    "from": {
+                        "startLines": "2,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,473",
+                        "endLines": "8,13",
+                        "endColumns": "12,12",
+                        "endOffsets": "468,697"
+                    },
+                    "to": {
+                        "startLines": "8,15",
+                        "startColumns": "4,4",
+                        "startOffsets": "490,908",
+                        "endLines": "14,19",
+                        "endColumns": "12,12",
+                        "endOffsets": "903,1132"
+                    }
+                }
+            ]
+        }
+    ]
+}

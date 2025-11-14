@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,24 A30,30 0 1,1 54,84 A30,30 0 1,1 54,24 Z"/>
+
+    <!-- Community Icon (simplified people group) -->
+    <group android:translateX="54"
+           android:translateY="54">
+
+        <!-- Person 1 (left) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M-15,-10 A5,5 0 1,1 -15,0 A5,5 0 1,1 -15,-10 Z"/>
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M-20,2 L-10,2 L-8,15 L-22,15 Z"/>
+
+        <!-- Person 2 (center) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M0,-10 A5,5 0 1,1 0,0 A5,5 0 1,1 0,-10 Z"/>
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M-5,2 L5,2 L7,15 L-7,15 Z"/>
+
+        <!-- Person 3 (right) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M15,-10 A5,5 0 1,1 15,0 A5,5 0 1,1 15,-10 Z"/>
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M10,2 L20,2 L22,15 L8,15 Z"/>
+    </group>
+
+    <!-- AI Chat Bubble -->
+    <path
+        android:fillColor="#FF9800"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M70,65 Q70,60 65,60 L45,60 Q40,60 40,65 L40,75 Q40,80 45,80 L60,80 L65,85 L65,80 Q70,80 70,75 Z"/>
+
+    <!-- Chat dots -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,70 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,70 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,70 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+</vector>

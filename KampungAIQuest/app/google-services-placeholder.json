@@ -1,0 +1,36 @@
+{
+  "_comment": "This is a PLACEHOLDER file. You need to replace this with your actual google-services.json from Firebase Console",
+  "instructions": [
+    "1. Go to https://console.firebase.google.com",
+    "2. Create a new project or select existing one",
+    "3. Add an Android app with package name: com.kampung.aiquest",
+    "4. Download the google-services.json file",
+    "5. Replace this file with the downloaded google-services.json",
+    "6. Rename it to google-services.json (remove -placeholder)"
+  ],
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "YOUR_PROJECT_ID"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "YOUR_APP_ID",
+        "android_client_info": {
+          "package_name": "com.kampung.aiquest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ]
+}

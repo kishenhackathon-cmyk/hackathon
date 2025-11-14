@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="away">#FFC107</color>
+    <color name="busy">#F44336</color>
+    <color name="colorAccent">#2196F3</color>
+    <color name="colorAccentDark">#1976D2</color>
+    <color name="colorAccentLight">#BBDEFB</color>
+    <color name="colorBackground">#FAFAFA</color>
+    <color name="colorError">#D32F2F</color>
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorPrimaryLight">#C8E6C9</color>
+    <color name="colorSecondary">#FF9800</color>
+    <color name="colorSecondaryDark">#F57C00</color>
+    <color name="colorSecondaryLight">#FFE0B2</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="confused">#CE93D8</color>
+    <color name="excited">#FFB74D</color>
+    <color name="happy">#FFD54F</color>
+    <color name="neutral">#B0BEC5</color>
+    <color name="offline">#9E9E9E</color>
+    <color name="online">#4CAF50</color>
+    <color name="ripple_dark">#33FFFFFF</color>
+    <color name="ripple_light">#1F000000</color>
+    <color name="sad">#90CAF9</color>
+    <color name="semi_transparent">#80000000</color>
+    <color name="textDisabled">#BDBDBD</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="textOnSecondary">#FFFFFF</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="transparent">#00000000</color>
+    <color name="worried">#EF9A9A</color>
+    <string name="activities">Activities</string>
+    <string name="add_new_friend">Add a New Friend</string>
+    <string name="all_activities">All</string>
+    <string name="already_have_account">I already have an account</string>
+    <string name="app_name">Kampung AI Quest</string>
+    <string name="assistant">Assistant</string>
+    <string name="call">Call</string>
+    <string name="camera_permission">Camera permission is needed for profile photos</string>
+    <string name="caregiver_alerts">Caregiver Alerts</string>
+    <string name="careline_desc">Share data for emergency response</string>
+    <string name="careline_integration">CareLine Integration</string>
+    <string name="community">Community</string>
+    <string name="companion">Companion</string>
+    <string name="deny">Deny</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="edit_profile">Edit My Profile</string>
+    <string name="edit_profile_desc">Update your personal information</string>
+    <string name="educational">Educational</string>
+    <string name="enable_caregiver">Enable Caregiver Alerts</string>
+    <string name="enable_caregiver_desc">Alert caregivers in case of need</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_loading">Loading failed. Please try again.</string>
+    <string name="error_network">Please check your internet connection</string>
+    <string name="error_voice_recognition">Voice recognition unavailable</string>
+    <string name="event_reminders">Event Reminders</string>
+    <string name="event_reminders_desc">Get notified for upcoming events</string>
+    <string name="events">Events</string>
+    <string name="explore_community">Explore Your Community</string>
+    <string name="friends">Friends</string>
+    <string name="gcm_defaultSenderId" translatable="false">831707460156</string>
+    <string name="google_api_key" translatable="false">AIzaSyDr0qpgBoftDmhNG6IpXV_mEFgKPd3r8m8</string>
+    <string name="google_app_id" translatable="false">1:831707460156:android:ba800971af22e979eb4939</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDr0qpgBoftDmhNG6IpXV_mEFgKPd3r8m8</string>
+    <string name="google_storage_bucket" translatable="false">kampungaiquest.firebasestorage.app</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="health">Health</string>
+    <string name="hello_user">Hello %1$s,</string>
+    <string name="home">Home</string>
+    <string name="how_feeling">How are you feeling?</string>
+    <string name="join_kampung">Join Our Kampung</string>
+    <string name="kampung_ai">Kampung AI</string>
+    <string name="kampung_ai_desc">Allow AI to monitor activity for safety</string>
+    <string name="kampung_connect">Kampung Connect</string>
+    <string name="listening">Listening...</string>
+    <string name="location_permission">Location permission helps us find activities near you</string>
+    <string name="lovely_to_see_you">It\'s lovely to see you today!</string>
+    <string name="manage_caregivers">Manage Caregivers</string>
+    <string name="manage_caregivers_desc">Add or remove caregiver contacts</string>
+    <string name="message">Message</string>
+    <string name="microphone_permission">Microphone permission is required for voice chat</string>
+    <string name="miles_away">%1$.1f miles away</string>
+    <string name="my_friends">My Friends</string>
+    <string name="my_preferences">My Preferences</string>
+    <string name="notification_permission">Notification permission keeps you updated</string>
+    <string name="online">Online</string>
+    <string name="outdoors">Outdoors</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="play_music">Play some music</string>
+    <string name="points">%1$d pts</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_desc">View our privacy practices</string>
+    <string name="privacy_settings">Privacy Settings</string>
+    <string name="profile">Profile</string>
+    <string name="project_id" translatable="false">kampungaiquest</string>
+    <string name="ready_to_chat">Let me know when you\'re ready to chat. Just tap the microphone below.</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="settings_safety">Settings &amp; Safety</string>
+    <string name="social">Social</string>
+    <string name="speaking">Speaking...</string>
+    <string name="start_quest">Start Quest</string>
+    <string name="success_friend_added">Friend added successfully</string>
+    <string name="success_profile_updated">Profile updated successfully</string>
+    <string name="success_quest_joined">You\'ve joined the quest!</string>
+    <string name="success_settings_saved">Settings saved successfully</string>
+    <string name="tell_story">Tell me a story</string>
+    <string name="text_size">Text Size</string>
+    <string name="text_size_desc">Make text easier to read</string>
+    <string name="trusted_contacts">My Trusted Contacts</string>
+    <string name="view_details">View Details</string>
+    <string name="welcome_description">Connect with Friends, Old and New</string>
+    <string name="welcome_details">Find and chat with neighbors and friends, building meaningful connections right in your community.</string>
+    <string name="welcome_message">Your Community is Here!</string>
+    <string name="welcome_subtitle">AI Quest</string>
+    <string name="welcome_title">Kampung</string>
+    <string name="wellness">Wellness</string>
+    <string name="whats_weather">What\'s the weather?</string>
+    <style name="Theme.KampungAIQuest" parent="android:Theme.Material.Light.NoActionBar">
+        
+        <item name="android:colorPrimary">@color/colorPrimary</item>
+        <item name="android:colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="android:colorAccent">@color/colorAccent</item>
+
+        
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+
+        
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+
+        
+        <item name="android:textColorPrimary">@color/textPrimary</item>
+        <item name="android:textColorSecondary">@color/textSecondary</item>
+
+        
+        <item name="android:textSize">18sp</item>
+
+        
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+    </style>
+    <style name="Theme.KampungAIQuest.ExtraLargeText" parent="Theme.KampungAIQuest">
+        <item name="android:textSize">26sp</item>
+    </style>
+    <style name="Theme.KampungAIQuest.LargeText" parent="Theme.KampungAIQuest">
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="Theme.KampungAIQuest.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/colorPrimary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.KampungAIQuest</item>
+    </style>
+</resources>

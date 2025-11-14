@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include user preferences and settings -->
+    <include domain="sharedpref" path="."/>
+
+    <!-- Include database files -->
+    <include domain="database" path="."/>
+
+    <!-- Include internal app files -->
+    <include domain="file" path="."/>
+
+    <!-- Exclude cache and temporary files -->
+    <exclude domain="cache" path="."/>
+    <exclude domain="file" path="instant-run"/>
+    <exclude domain="file" path="tmp/"/>
+</full-backup-content>
